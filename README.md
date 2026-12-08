@@ -20,6 +20,9 @@ My first Python project as a BTech AIML student.
 ```bash
 python student_management.py
 ```
+## Project Output
+
+![Student Management System Output](student_management_output.png)
 
 ## Learning Outcome
 Practised Python classes, objects, constructors, methods and conditional statements.
