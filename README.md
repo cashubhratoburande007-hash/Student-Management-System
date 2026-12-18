@@ -1,31 +1,78 @@
-# Student Management System 🎓
+# 🎓 Student Management System
 
-My first Python project as a BTech AIML student.
+A beginner-friendly Python project developed as part of my B.Tech in Artificial Intelligence and Machine Learning.
 
-## Features
-- Student details management
-- Marks entry for Maths, Python and AI
-- Total and average calculation
-- Pass/Fail checking
-- Grade calculation
+## 🚀 Project Overview
 
-## Technologies Used
+The Student Management System is a Python-based application that stores student details, manages marks, calculates academic performance, and assigns grades.
+
+## ✨ Features
+
+- Stores student name, age and course.
+- Accepts marks in Maths, Python and AI.
+- Calculates total and average marks.
+- Checks Pass/Fail status.
+- Assigns grades based on performance.
+- Saves student details in a text file.
+
+## 🛠️ Technologies Used
+
 - Python
 - Object-Oriented Programming (OOP)
+- Classes and Objects
 - Conditional Statements
+- File Handling
 - User Input
 
-## How to Run
+## 📂 Project Structure
+
+```text
+Student-Management-System/
+│
+├── student_management.py
+├── student_details.txt
+├── student_management_output.png
+└── README.md
+```
+
+## ⚙️ How to Run
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/cashubhratoburande007-hash/Student-Management-System.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd Student-Management-System
+```
+
+**3. Run the Python program**
 
 ```bash
 python student_management.py
 ```
-## Project Output
+
+## 📸 Project Output
 
 ![Student Management System Output](student_management_output.png)
 
-## Learning Outcome
-Practised Python classes, objects, constructors, methods and conditional statements.
+## 📚 Learning Outcomes
 
-## Author
-Shubhrato Burande
+- Understanding Python classes and objects.
+- Using constructors and methods.
+- Implementing conditional logic.
+- Performing calculations in Python.
+- Learning basic file handling.
+
+## 👨‍💻 Author
+
+**Shubhrato Burande**
+
+B.Tech – Artificial Intelligence & Machine Learning
+
+Aspiring AI/ML Engineer
+
+[GitHub Profile](https://github.com/cashubhratoburande007-hash)
